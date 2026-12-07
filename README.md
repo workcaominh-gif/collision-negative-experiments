@@ -4,7 +4,11 @@ Seven small experiments from a dashcam forward-collision-warning project that di
 
 ## Demo
 
-![Animated chart of the experiments against their baselines](media/demo.gif)
+<!-- inline-videos -->
+**Full video (mp4, 12 scenes, about 25 s)** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/376229dc-f1d3-4d4a-98aa-cad0da17c4f6
+
 
 [Full video (mp4, 12 scenes, about 25 s)](media/demo.mp4) and the static [summary chart](media/summary.png). The video is a bar-chart animation of the numbers in the table below; there is no dashcam footage.
 
